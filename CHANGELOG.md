@@ -6,6 +6,13 @@
 
 ---
 
+## Chiusura torneo — 03/12/2026
+**Torneo concluso il 30/11/2026**
+- Form di segnalazione partite disattivato (grigio, invio bloccato, pagina "Torneo concluso" all'avvio)
+- Home: card "Segnala un Risultato" in grigio con dicitura "Chiuso"
+
+---
+
 ## v8.7 — 26/07/2026
 **Classifica pubblica con colonne ordinabili**
 - Click sull'intestazione di colonna → ordina per quella colonna
