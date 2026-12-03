@@ -1,5 +1,5 @@
 {
-  "sedeCorrente": "Levico",
+  "sedeCorrente": "Cantù",
   "giocatori": [
     {
       "nome": "Agostini Cristian",
@@ -21112,6 +21112,29 @@
       "importataDaDdT": true
     },
     {
+      "id": "MATCH-MX777Z5T-27",
+      "blu": [
+        "Felicetti Carlo",
+        "Mattivi Brian"
+      ],
+      "rossi": [
+        "D'Aquilio Annachiara",
+        "Agostini Cristian"
+      ],
+      "golBlu": 14,
+      "golRossi": 12,
+      "timestampGara": 1795781700000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Levico",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
       "id": "MATCH-MWYZWV9T-6",
       "blu": [
         "Morelli Riccardo",
@@ -21131,6 +21154,29 @@
         false
       ],
       "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5S-26",
+      "blu": [
+        "Agostini Cristian",
+        "Mattivi Brian"
+      ],
+      "rossi": [
+        "D'Aquilio Annachiara",
+        "Felicetti Carlo"
+      ],
+      "golBlu": 7,
+      "golRossi": 10,
+      "timestampGara": 1795782600000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Levico",
       "intergirone": false,
       "importataDaDdT": true
     },
@@ -21409,6 +21455,581 @@
       "sede": "Levico",
       "intergirone": true,
       "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5R-25",
+      "blu": [
+        "Dan Cojocaru",
+        "Riva Alessandro"
+      ],
+      "rossi": [
+        "Mazzonetto Alessandro",
+        "Marchesi Angelo"
+      ],
+      "golBlu": 4,
+      "golRossi": 10,
+      "timestampGara": 1796039820000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5R-24",
+      "blu": [
+        "Morelli Riccardo",
+        "Caironi Davide"
+      ],
+      "rossi": [
+        "Marchesi Angelo",
+        "Dan Cojocaru"
+      ],
+      "golBlu": 10,
+      "golRossi": 7,
+      "timestampGara": 1796040360000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5P-23",
+      "blu": [
+        "Dan Cojocaru",
+        "Riva Alessandro"
+      ],
+      "rossi": [
+        "Sidari Giuseppe",
+        "Marchesi Angelo"
+      ],
+      "golBlu": 10,
+      "golRossi": 6,
+      "timestampGara": 1796041200000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5N-22",
+      "blu": [
+        "Marchesi Angelo",
+        "Riva Alessandro"
+      ],
+      "rossi": [
+        "Morelli Riccardo",
+        "Sidari Giuseppe"
+      ],
+      "golBlu": 10,
+      "golRossi": 6,
+      "timestampGara": 1796041680000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5L-21",
+      "blu": [
+        "Morelli Riccardo",
+        "Sidari Giuseppe"
+      ],
+      "rossi": [
+        "Riva Alessandro",
+        "Mazzonetto Alessandro"
+      ],
+      "golBlu": 10,
+      "golRossi": 5,
+      "timestampGara": 1796042160000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5K-20",
+      "blu": [
+        "Osti Francesco",
+        "Zuccatti Matteo"
+      ],
+      "rossi": [
+        "Biondo Alfio",
+        "Delvai Claudio S."
+      ],
+      "golBlu": 7,
+      "golRossi": 10,
+      "timestampGara": 1796042700000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Levico",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5J-19",
+      "blu": [
+        "Osti Francesco",
+        "Biondo Alfio"
+      ],
+      "rossi": [
+        "Zuccatti Matteo",
+        "Delvai Claudio S."
+      ],
+      "golBlu": 10,
+      "golRossi": 8,
+      "timestampGara": 1796042880000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Levico",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5G-16",
+      "blu": [
+        "Dalsaso Matteo",
+        "Felicetti Carlo"
+      ],
+      "rossi": [
+        "Segalla Enrico",
+        "Leonardelli Stefano"
+      ],
+      "golBlu": 6,
+      "golRossi": 10,
+      "timestampGara": 1796042940000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Levico",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5H-17",
+      "blu": [
+        "Osti Francesco",
+        "Biondo Alfio"
+      ],
+      "rossi": [
+        "Zuccatti Matteo",
+        "Delvai Claudio S."
+      ],
+      "golBlu": 10,
+      "golRossi": 3,
+      "timestampGara": 1796042940000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Levico",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5I-18",
+      "blu": [
+        "Dalsaso Matteo",
+        "Segalla Enrico"
+      ],
+      "rossi": [
+        "Felicetti Carlo",
+        "Todesco Alessandro"
+      ],
+      "golBlu": 11,
+      "golRossi": 13,
+      "timestampGara": 1796042940000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Levico",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5E-15",
+      "blu": [
+        "Dalsaso Matteo",
+        "Segalla Enrico"
+      ],
+      "rossi": [
+        "Felicetti Carlo",
+        "Leonardelli Stefano"
+      ],
+      "golBlu": 10,
+      "golRossi": 3,
+      "timestampGara": 1796043060000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Levico",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5D-14",
+      "blu": [
+        "Todesco Alessandro",
+        "Trivisonno Andrea"
+      ],
+      "rossi": [
+        "Girardelli Giancarlo",
+        "Agostini Cristian"
+      ],
+      "golBlu": 10,
+      "golRossi": 8,
+      "timestampGara": 1796045340000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Levico",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5C-13",
+      "blu": [
+        "Angelon Francesco",
+        "Mazzonetto Alessandro"
+      ],
+      "rossi": [
+        "Morelli Riccardo",
+        "Riva Alessandro"
+      ],
+      "golBlu": 10,
+      "golRossi": 2,
+      "timestampGara": 1796064960000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5B-12",
+      "blu": [
+        "Angelon Francesco",
+        "Morelli Riccardo"
+      ],
+      "rossi": [
+        "Caironi Davide",
+        "Riva Alessandro"
+      ],
+      "golBlu": 3,
+      "golRossi": 10,
+      "timestampGara": 1796065380000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z57-9",
+      "blu": [
+        "Caironi Davide",
+        "Mazzonetto Alessandro"
+      ],
+      "rossi": [
+        "Angelon Francesco",
+        "Morelli Riccardo"
+      ],
+      "golBlu": 7,
+      "golRossi": 10,
+      "timestampGara": 1796068680000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z5A-11",
+      "blu": [
+        "Morelli Riccardo",
+        "Caironi Davide"
+      ],
+      "rossi": [
+        "Mazzonetto Alessandro",
+        "Riva Alessandro"
+      ],
+      "golBlu": 10,
+      "golRossi": 8,
+      "timestampGara": 1796068680000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z58-10",
+      "blu": [
+        "Morelli Riccardo",
+        "Mazzonetto Alessandro"
+      ],
+      "rossi": [
+        "Riva Alessandro",
+        "Angelon Francesco"
+      ],
+      "golBlu": 8,
+      "golRossi": 10,
+      "timestampGara": 1796069340000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z55-8",
+      "blu": [
+        "Angelon Francesco",
+        "Caironi Davide"
+      ],
+      "rossi": [
+        "Mazzonetto Alessandro",
+        "Riva Alessandro"
+      ],
+      "golBlu": 2,
+      "golRossi": 10,
+      "timestampGara": 1796070300000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z51-7",
+      "blu": [
+        "Angelon Francesco",
+        "Mazzonetto Alessandro"
+      ],
+      "rossi": [
+        "Morelli Riccardo",
+        "Riva Alessandro"
+      ],
+      "golBlu": 10,
+      "golRossi": 8,
+      "timestampGara": 1796071020000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z4Z-6",
+      "blu": [
+        "Mazzonetto Alessandro",
+        "Riva Alessandro"
+      ],
+      "rossi": [
+        "Caironi Davide",
+        "Morelli Riccardo"
+      ],
+      "golBlu": 10,
+      "golRossi": 1,
+      "timestampGara": 1796071800000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z4X-5",
+      "blu": [
+        "Caironi Davide",
+        "Mazzonetto Alessandro"
+      ],
+      "rossi": [
+        "Morelli Riccardo",
+        "Riva Alessandro"
+      ],
+      "golBlu": 11,
+      "golRossi": 9,
+      "timestampGara": 1796072580000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z4V-4",
+      "blu": [
+        "Riva Alessandro",
+        "Caironi Davide"
+      ],
+      "rossi": [
+        "Morelli Riccardo",
+        "Mazzonetto Alessandro"
+      ],
+      "golBlu": 10,
+      "golRossi": 3,
+      "timestampGara": 1796073060000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z4T-3",
+      "blu": [
+        "Morelli Riccardo",
+        "Caironi Davide"
+      ],
+      "rossi": [
+        "Mazzonetto Alessandro",
+        "Riva Alessandro"
+      ],
+      "golBlu": 4,
+      "golRossi": 10,
+      "timestampGara": 1796073540000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z4R-2",
+      "blu": [
+        "Riva Alessandro",
+        "Caironi Davide"
+      ],
+      "rossi": [
+        "Mazzonetto Alessandro",
+        "Morelli Riccardo"
+      ],
+      "golBlu": 10,
+      "golRossi": 3,
+      "timestampGara": 1796073900000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
+    },
+    {
+      "id": "MATCH-MX777Z4O-1",
+      "blu": [
+        "Mazzonetto Alessandro",
+        "Caironi Davide"
+      ],
+      "rossi": [
+        "Riva Alessandro",
+        "Morelli Riccardo"
+      ],
+      "golBlu": 14,
+      "golRossi": 16,
+      "timestampGara": 1796075040000,
+      "invalidati": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sede": "Cantù",
+      "intergirone": false,
+      "importataDaDdT": true
     }
   ],
   "parametri": {
@@ -21449,8 +22070,8 @@
     }
   },
   "_meta": {
-    "salvato_il": "27/11/2026, 23:20:29",
-    "partite": 920,
+    "salvato_il": "03/12/2026, 07:53:53",
+    "partite": 947,
     "giocatori": 61,
     "versione_app": "4.5"
   }
